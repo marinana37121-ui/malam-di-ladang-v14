@@ -1,0 +1,19 @@
+name: Setup Malam di Ladang
+
+on:
+  workflow_dispatch:
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extract source
+        run: unzip -o src.zip -d .
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Check available scripts
+        run: npm run
