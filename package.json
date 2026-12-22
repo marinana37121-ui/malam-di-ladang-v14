@@ -1,0 +1,24 @@
+{
+  "name": "malam-di-ladang-v14",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts MalamDiLadang out/malam-di-ladang-v14.mp4",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.320",
+    "@remotion/three": "4.0.320",
+    "@react-three/fiber": "8.18.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.320",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.18",
+    "@types/three": "0.170.0",
+    "typescript": "5.7.3"
+  }
+}
